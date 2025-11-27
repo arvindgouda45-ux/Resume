@@ -1,0 +1,129 @@
+/* -------------------------
+   GLOBAL STYLES
+------------------------- */
+body {
+  font-family: "Times New Roman", serif;
+  background: #e0f2e0;                   /* light greenish background */
+  margin: 0;
+  padding: 20px;
+  color: #000;
+}
+
+header, footer, section {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* -------------------------
+   HEADER
+------------------------- */
+header {
+  text-align: center;
+  padding: 15px;
+  background: #c5e1a5;                   /* pale green strip */
+  border: 2px solid #2e7d32;
+  border-bottom: none;
+  border-radius: 8px 8px 0 0;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+header h2 {
+  font-size: 1.2rem;
+  font-weight: normal;
+  margin: 5px 0;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #2e7d32;
+  margin: 10px 0;
+}
+
+/* -------------------------
+   TABLE STYLE
+------------------------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #f1f8e9;                    /* light green table background */
+  border: 2px solid #2e7d32;
+}
+
+thead th {
+  background: #a5d6a7;                     /* darker header */
+  border: 1px solid #2e7d32;
+  padding: 8px;
+  font-size: 0.95rem;
+}
+
+tbody td, tfoot td {
+  border: 1px solid #2e7d32;
+  padding: 6px 8px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+tbody tr:nth-child(even) {
+  background: #dcedc8;                     /* alternate rows */
+}
+
+tfoot td {
+  font-weight: bold;
+  background: #c5e1a5;
+}
+
+/* -------------------------
+   SECTIONS
+------------------------- */
+section {
+  border: 2px solid #2e7d32;
+  border-top: none;
+  background: #f1f8e9;
+  padding: 15px;
+}
+
+section h3 {
+  text-align: center;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  font-size: 1.1rem;
+}
+
+p strong {
+  color: #1b5e20;
+}
+
+/* -------------------------
+   FOOTER
+------------------------- */
+footer {
+  text-align: center;
+  border: 2px solid #2e7d32;
+  border-top: none;
+  background: #c5e1a5;
+  padding: 10px;
+  font-size: 0.9rem;
+  border-radius: 0 0 8px 8px;
+}
+
+footer small {
+  display: block;
+  margin: 4px 0;
+}
+
+/* -------------------------
+   RESPONSIVE
+------------------------- */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+  table, thead th, tbody td {
+    font-size: 0.8rem;
+  }
+}
